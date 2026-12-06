@@ -2,6 +2,13 @@
 
 Selamat datang di **Buku Panduan Pengerjaan Proyek KIPP Triune Academic Commons: *AI for Academic Work*** untuk **UAS II2100 Komunikasi Interpersonal dan Publik (KIPP) 2026**.
 
+Tugas anda adalah membuat tiga karya dalam format qmd (Quarto Markdown)
+
+1. **Artefak**: Karya akademik yang dikembangkan selama proyek, yang relevan dengan tema yang dipilih, sesuai penugasan.
+2. **Paper TAIDA**: Paper akademik 2 halaman yang mempromosikan artefak yang telah dikembangkan, menggunakan kerangka TAIDA (Target, Audience, Intent, Design, Action)
+3. **Slide 5 Menit**: Slide presentasi 5 menit (5 slide) yang mempromosikan artefak yang telah dikembangkan, menggunakan kerangka TAIDA (Target, Audience, Intent, Design, Action).
+
+
 Buku panduan ini dirancang sebagai pegangan praktis bagi **60+ mahasiswa (12 tim)** selama **3 minggu** pelaksanaan proyek untuk membangun *Academic Starter Kit* berbantuan AI secara kolaboratif, terverifikasi, dan etis dalam satu repositori tunggal (`kipp-triune-academic-commons`).
 
 ## Apa yang Ada di Buku Ini?
