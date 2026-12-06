@@ -1,0 +1,65 @@
+# Anatomi Repositori & Peta Keluaran Proyek
+
+## Struktur Folder Utama Repositori Sumber
+
+Repositori `kipp-triune-academic-commons` tersusun rapi agar penulis, reviewer, dan skrip otomasi bekerja di tempat yang jelas:
+
+```text
+portal/                   Halaman depan website (HTML/CSS/JS)
+topics/                   42 artefak akademik siap diisi (6 tema × 7 artefak)
+learning-paths/           6 alur belajar dan halaman indeks
+forum/                    Panduan dan halaman forum (GitHub Discussions)
+docs/                     Panduan proyek, workflow mahasiswa, dan standar indeks
+templates/                Template knowledge, skill, prompt, case, review, user-test
+assessments/              Rubrik penilaian dan panduan showcase
+governance/               Daftar tim (team-roster.csv) dan log keputusan
+ARTIFACT_REGISTER.csv     Sumber tunggal data katalog 42 artefak
+_quarto.yml               Konfigurasi website Quarto
+scripts/                  Skrip validasi dan build website (Python)
+.github/workflows/        Otomasi validasi PR (validate.yml) & deploy (publish.yml)
+_site/                    Output sementara Quarto (jangan diedit manual)
+_public/                  Output website final (jangan diedit manual)
+```
+
+## `ARTIFACT_REGISTER.csv` dan Sistem Kode `TT.JJ.NN`
+
+Seluruh katalog website (`catalog.qmd`, `artifacts.json`, dan `artifacts-data.js`) dibangkitkan otomatis dari satu berkas: **`ARTIFACT_REGISTER.csv`**.
+
+Setiap berkas artefak menggunakan **kode hierarkis `TT.JJ.NN`** pada nama file dan folder:
+
+- **`TT`**: Kode tema (`01` hingga `06`).
+- **`JJ`**: Kode jenis artefak (`01` = *knowledge*, `02` = *skills*, `03` = *ai-prompts*, `04` = *case-studies*).
+- **`NN`**: Nomor urut artefak dalam jenis tersebut (`01` atau `02`).
+
+Contoh: `topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd` memiliki `index_code: "01.01.01"` dan `id: "K-L01"`.
+
+> **Aturan Keras:** Berkas artefak sudah tersedia sebagai kerangka. **Edit berkas sesuai ID tim Anda**—jangan membuat duplikat, jangan mengganti nama folder/file, dan jangan mengubah `id` atau `index_code` pada YAML front matter.
+
+## Enam Tema Utama dan Pembagian 12 Tim
+
+| Kode | Tema | Penanggung Jawab | Fokus Utama |
+|---|---|---|---|
+| **T01** | **AI for Learning** | Tim 01 & Tim 02 | Prinsip belajar efektif, metakognisi, kuis formatif, *Socratic AI Tutor*, uji miskonsepsi |
+| **T02** | **AI for Literature Research** | Tim 03 & Tim 04 | Pembacaan kritis paper, validasi sumber, matriks literatur, *research gap*, sintesis 5 paper |
+| **T03** | **AI for Academic Writing** | Tim 05 & Tim 06 | Struktur karya ilmiah, integritas & atribusi AI, outline, revisi argumen, jejak perbaikan |
+| **T04** | **AI for Coding & Data Analysis** | Tim 07 & Tim 08 | Pemrograman & debugging, validasi & reproduksibilitas, notebook Python/Pandas/Matplotlib |
+| **T05** | **AI for Visualization & Presentation** | Tim 09 & Tim 10 | Komunikasi visual ilmiah, *storytelling* & TAIDA, diagram/grafik akurat, presentasi 5 menit |
+| **T06** | **AI for Academic Problem Solving** | Tim 11 & Tim 12 | *Problem framing*, analisis akar masalah, *decision matrix*, simulasi & risiko, solusi akademik |
+
+## Total Target Keluaran Proyek
+
+Total dokumen konten yang harus diisi dan dikembangkan adalah **48 dokumen**:
+
+- **42 artefak tematik** (di `topics/`):
+  - **12 *Knowledge*** (P0 — 2 per tema)
+  - **12 *Skills / Tutorials*** (P1 — 2 per tema)
+  - **12 *AI Prompts*** (P1 — 2 per tema)
+  - **6 *Integrated Case Studies*** (P2 — 1 per tema, kolaborasi pasangan tim)
+- **6 *Learning Paths*** (di `learning-paths/` — 1 per tema, kolaborasi pasangan tim).
+
+Selain 48 dokumen tersebut, proyek juga mewajibkan **keluaran proses**:
+1. Bukti *peer review* lintas tim pada Pull Request.
+2. Bukti *user test* dari minimal 2 pengguna di luar tim pembuat.
+3. Aktivitas diskusi di GitHub Discussions.
+4. Paper promosi TAIDA & presentasi showcase 5 menit.
+5. Portofolio dan refleksi individu tiap mahasiswa.

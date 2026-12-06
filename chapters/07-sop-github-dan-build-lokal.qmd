@@ -1,0 +1,122 @@
+# SOP Teknis GitHub, Validasi Lokal, & Build Portal
+
+## Tiga Jalur Pengerjaan GitHub
+
+Mahasiswa dapat memilih jalur sesuai kenyamanan teknis:
+
+- **Jalur A — Browser GitHub:** Edit file `.qmd` langsung di web GitHub → commit ke branch baru → buka Pull Request (cocok untuk penulis teks/pemula).
+- **Jalur B — GitHub Desktop:** Clone, buat branch, commit, dan push via antarmuka grafis.
+- **Jalur C — Terminal / VS Code:** Disarankan bagi Ketua Kelompok dan penulis artefak kode/notebook.
+
+---
+
+## SOP Ketua Kelompok: *Cloning* hingga *Pull Request*
+
+### 1. Persiapan & *Cloning* (Sekali di Awal)
+
+Pastikan **Git** dan **Python 3.10+** sudah terpasang:
+
+```powershell
+git --version
+python --version
+
+git config --global user.name "Nama Ketua Kelompok"
+git config --global user.email "email-github@anda.com"
+
+# Ganti URL dengan URL repositori resmi kelas
+git clone https://github.com/ORGANISASI/kipp-triune-academic-commons.git
+cd kipp-triune-academic-commons
+```
+
+> Jangan jalankan `git init` di dalam folder hasil clone. Jika tidak punya izin push langsung, lakukan **Fork** dulu di GitHub.
+
+### 2. Sinkronisasi & Buat *Branch* Baru (Setiap Mulai 1 Artefak)
+
+Aturan wajib: **jangan pernah bekerja langsung di `main`**. Satu artefak = satu branch.
+
+```powershell
+git switch main
+git pull --ff-only origin main
+git switch -c tim-01/K-L01-prinsip-belajar-ai
+```
+
+### 3. Pengerjaan & Penggabungan Konten Tim
+
+- Edit file `.qmd` yang sudah ada sesuai `ARTIFACT_REGISTER.csv` (jangan buat file duplikat atau mengubah `id`/`index_code`).
+- Gabungkan kontribusi anggota, verifikasi sitasi, isi `ai_usage`, serta pastikan dua heading wajib (`Catatan penggunaan AI dan etika` dan `Peer review, uji pengguna, dan refleksi`) tetap utuh.
+
+### 4. Validasi Lokal (Wajib Sebelum Commit)
+
+Semua skrip di `scripts/` hanya memakai Python *standard library* (tanpa `pip install`):
+
+```powershell
+python scripts/check_artifacts.py
+python scripts/check_portal.py
+python scripts/build_catalog.py
+```
+
+Pastikan hasil pemeriksaan mencetak **`PASS`**.
+
+### 5. *Commit* & *Push* ke GitHub
+
+```powershell
+git status
+git diff
+
+# Tambahkan HANYA file artefak yang dikerjakan (hindari 'git add .' sembarangan)
+git add topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd
+git commit -m "docs(K-L01): lengkapi konsep prinsip belajar efektif dengan AI"
+git push -u origin tim-01/K-L01-prinsip-belajar-ai
+```
+
+### 6. Membuka *Pull Request* (PR) & Revisi
+
+1. Buka repo di GitHub → **Compare & pull request** (*base*: `main`, *compare*: branch tim).
+2. Isi template PR (ID, Tim, Prioritas, Checklist, Temuan, dan tautan Issue).
+3. Minta minimal 1 **Reviewer dari tim lain** dan pastikan cek GitHub Actions (**Validate source artifacts**) berstatus hijau.
+4. Jika ada revisi dari reviewer, **jangan buat PR baru**—cukup edit di branch yang sama, validasi ulang, lalu `commit` & `push`:
+
+```powershell
+git switch tim-01/K-L01-prinsip-belajar-ai
+python scripts/check_artifacts.py
+git add topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd
+git commit -m "fix(K-L01): perbaiki referensi dan tambah hasil user test"
+git push
+```
+
+> **3 Pantangan Ketua Kelompok:** (1) Jangan edit/push langsung ke `main`; (2) Jangan jalankan `git push --force` atau `git reset --hard` pada branch bersama; (3) Jangan tekan tombol **Merge** tanpa mandat koordinator.
+
+---
+
+## Ringkasan 4 Skrip Build & Validasi
+
+| Skrip | Fungsi Utama |
+|---|---|
+| `scripts/check_artifacts.py` | Memeriksa jumlah 42 artefak, YAML, heading wajib, kode `TT.JJ.NN`, tautan tema & learning path, serta bagian `## Asesmen`. |
+| `scripts/check_portal.py` | Memeriksa kelengkapan aset `portal/` dan binding `window.KIPP_ARTIFACTS` ke output Quarto (`learn/`). |
+| `scripts/build_catalog.py` | Membangkitkan ulang `catalog.qmd` dari `ARTIFACT_REGISTER.csv`. |
+| `scripts/build_portal.py` | Merakit situs final di `_public/` (portal depan + JSON/JS katalog + hasil render Quarto `_site/` ke `/learn/` + arsip dokumen `/repository/`). |
+
+## Menjalankan Build & Pratinjau Website Secara Lokal
+
+### Mode Lengkap (dengan Quarto CLI)
+
+```powershell
+python scripts/check_artifacts.py
+python scripts/check_portal.py
+python scripts/build_catalog.py
+quarto render
+python scripts/build_portal.py
+python -m http.server 8000 --directory _public
+```
+
+Buka `http://localhost:8000/` (portal depan) dan `http://localhost:8000/learn/` (materi Quarto).
+
+### Mode Pratinjau Cepat (Tanpa Quarto)
+
+```powershell
+python scripts/build_portal.py --allow-missing-quarto
+python -m http.server 8000 --directory _public
+```
+
+*(Pada mode ini halaman `/learn/` berisi placeholder sementara hingga `quarto render` dijalankan; jangan digunakan untuk publikasi final.)*

@@ -1,0 +1,18 @@
+# Kata Pengantar {.unnumbered}
+
+Selamat datang di **Buku Panduan Pengerjaan Proyek KIPP Triune Academic Commons: *AI for Academic Work*** untuk **UAS II2100 Komunikasi Interpersonal dan Publik (KIPP) 2026**.
+
+Buku panduan ini dirancang sebagai pegangan praktis bagi **60+ mahasiswa (12 tim)** selama **3 minggu** pelaksanaan proyek untuk membangun *Academic Starter Kit* berbantuan AI secara kolaboratif, terverifikasi, dan etis dalam satu repositori tunggal (`kipp-triune-academic-commons`).
+
+## Apa yang Ada di Buku Ini?
+
+1. **Bab 1 — Pengenalan Proyek & Visi *Triune Intelligence***: Tujuan portal, semangat kolaborasi manusia + AI, kerangka **TAIDA**, dan arsitektur *satu repositori, satu website*.
+2. **Bab 2 — Anatomi Repositori & Peta Keluaran**: Struktur folder, peran `ARTIFACT_REGISTER.csv`, kode hierarkis `TT.JJ.NN`, enam tema utama, dan target **42 artefak + 6 *learning paths***.
+3. **Bab 3 — *Learning Path* & Urutan Pengerjaan 3 Minggu**: Perbedaan komponen *given* vs *to be developed*, urutan 6 tahap pengerjaan per tema, dan matriks lengkap seluruh 6 tema.
+4. **Bab 4 — Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI**: Proses 5 tahap menjaga kualitas, peran 3 chatbot pendamping, standar *Quality Gate*, *peer review* lintas tim, dan *user test*.
+5. **Bab 5 — Kitab Prompt Penyusunan Artefak**: Kumpulan prompt siap pakai untuk 3 peran chatbot (Orkestrator, Penulis, Reviewer) dan 6 tahap pengerjaan.
+6. **Bab 6 — Diseminasi Karya: Paper TAIDA & Slide 5 Menit**: Prompt menyusun paper promosi artefak berbasis TAIDA serta slide-deck 5 slide lengkap dengan diagram Mermaid di setiap halaman.
+7. **Bab 7 — SOP GitHub, Validasi Lokal, & Build Portal**: Prosedur langkah-demi-langkah untuk Ketua Kelompok dari *cloning* hingga *Pull Request*, skrip validasi Python, dan build lokal Quarto.
+8. **Bab 8 — Penilaian, Checklist Kesiapan, & Lampiran**: Rubrik penilaian pilot, checklist pra-PR, glosarium, dan indeks berkas pendukung di folder `prompts/` serta `templates/`.
+
+> **Catatan Etika:** AI dalam proyek ini adalah mitra berpikir dan alat bantu produksi. Tanggung jawab verifikasi fakta, keaslian sitasi, pengujian nyata, dan integritas akademik sepenuhnya berada pada mahasiswa dan reviewer manusia.

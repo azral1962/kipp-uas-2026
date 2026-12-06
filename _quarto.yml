@@ -1,0 +1,33 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Panduan Pengerjaan Proyek: KIPP Triune Academic Commons"
+  subtitle: "AI for Academic Work — UAS KIPP 2026 (II2100)"
+  author: "Tim Pengajar II2100 KIPP"
+  date: "2026-12-06"
+  cover-image: cover.png
+  chapters:
+    - index.qmd
+    - chapters/01-pengenalan-proyek.qmd
+    - chapters/02-anatomi-repositori.qmd
+    - chapters/03-learning-path-dan-urutan.qmd
+    - chapters/04-penjaminan-mutu-dan-etika-ai.qmd
+    - chapters/05-kitab-prompt-artefak.qmd
+    - chapters/06-diseminasi-paper-dan-slide.qmd
+    - chapters/07-sop-github-dan-build-lokal.qmd
+    - chapters/08-penilaian-dan-lampiran.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+    number-sections: true
+    code-copy: true
+  

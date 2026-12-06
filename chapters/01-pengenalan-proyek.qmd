@@ -1,0 +1,50 @@
+# Pengenalan Proyek & Visi *Triune Intelligence*
+
+## Latar Belakang dan Tujuan Pembuatan Portal
+
+Proyek **KIPP Triune Academic Commons: *AI for Academic Work*** merupakan proyek kolaboratif selama **3 minggu (21 hari)** pada mata kuliah **II2100 Komunikasi Interpersonal dan Publik (KIPP)** yang melibatkan **60+ mahasiswa dalam 12 tim** (5–6 anggota per tim).
+
+Tujuan utama pembuatan portal ini adalah:
+
+1. **Membangun *Academic Starter Kit* untuk kerja akademik berbantuan AI:** Menyediakan sumber belajar terbuka yang praktis, teruji, dan etis bagi mahasiswa agar mampu memanfaatkan AI secara produktif dalam belajar, riset literatur, penulisan ilmiah, pemrograman/analisis data, visualisasi/presentasi, serta pemecahan masalah akademik.
+2. **Menyediakan satu pintu akses terpadu:** Menghubungkan **42 artefak akademik** dan **6 alur belajar (*learning paths*)** ke dalam satu katalog portal web yang mudah dijelajahi.
+3. **Menjamin transparansi kualitas dan integritas AI:** Setiap karya menampilkan status (*Draft*, *In review*, *Verified*), hasil *peer review* lintas tim, bukti uji pengguna (*user test*), serta atribusi dan batasan penggunaan AI secara jujur.
+4. **Menjadi wadah showcase, forum, dan portofolio:** Mengintegrasikan hasil karya dengan GitHub Discussions, presentasi showcase 5 menit, dan portofolio refleksi individu.
+
+## Visi *Triune Intelligence* dan Kerangka TAIDA
+
+Visi proyek ini adalah membangun komunitas pembelajar yang memberdayakan **tiga kecerdasan (*Triune Intelligence*)**:
+
+- **Kecerdasan Individu:** Nalar kritis, pemahaman konsep, dan tanggung jawab akademik setiap mahasiswa.
+- **Kecerdasan Kolektif:** Kolaborasi antartim, *peer review* yang konstruktif, serta uji coba oleh pengguna nyata.
+- **Kecerdasan Artifisial (AI):** Mitra bantu untuk eksplorasi ide, penyusunan struktur, prototipe, dan simulasi—dengan pemeriksaan manusia di setiap tahap.
+
+Setiap artefak, alur belajar, paper promosi, dan presentasi dirancang menggunakan strategi komunikasi **TAIDA**:
+
+| Elemen | Makna dalam Proyek KIPP |
+|---|---|
+| **Target** | Capaian kompetensi pengguna yang spesifik dan terukur. |
+| **Attention** | Pembuka yang menampilkan masalah/dilema akademik nyata. |
+| **Interest** | Mengaitkan masalah dengan kebutuhan dan konteks pembaca. |
+| **Desire** | Memperlihatkan nilai/manfaat realistis artefak beserta bukti uji & batasannya. |
+| **Action** | Latihan konkret, keputusan, atau langkah aksi yang langsung dapat dipraktikkan. |
+
+## Prinsip "Satu Repositori, Satu Website"
+
+Repositori `kipp-triune-academic-commons` adalah **satu sumber kebenaran (*single source of truth*)**. Website publik bukan proyek terpisah yang diedit manual, melainkan **hasil build otomatis** dari repositori sumber.
+
+```{mermaid}
+flowchart TB
+    A["Mahasiswa kerjakan artefak di branch"] --> B["Issue & Pull Request"]
+    B --> C["Peer review lintas tim & cek CI"]
+    C --> D{"Lolos Quality Gate?"}
+    D -- Belum --> A
+    D -- Ya --> E["Merge ke main oleh koordinator"]
+    E --> F["GitHub Actions: validasi & build"]
+    F --> G["Quarto render ke /learn/"]
+    F --> H["Portal & katalog ke /"]
+    G --> I["GitHub Pages publik"]
+    H --> I
+```
+
+> **Penting:** Proses build otomatis hanya memeriksa struktur teknis. Verifikasi kebenaran akademik, keaslian referensi, dan kegunaan artefak sepenuhnya tetap menjadi tanggung jawab mahasiswa dan dosen.

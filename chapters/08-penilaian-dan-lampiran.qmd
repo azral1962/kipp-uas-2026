@@ -1,0 +1,45 @@
+# Penilaian, Checklist Kesiapan, & Lampiran
+
+## Rubrik Penilaian Proyek Pilot (Usulan)
+
+Penilaian tidak diukur dari sekadar jumlah commit, melainkan dari bukti Pull Request, komentar review, hasil pengujian, presentasi showcase, dan refleksi individu:
+
+| Kriteria | Bobot | Bukti Utama |
+|---|---:|---|
+| **Kontribusi individual** | 25% | Issue, PR, commit yang terverifikasi, dan peran nyata di tim. |
+| **Komunikasi dan TAIDA** | 25% | Penerapan TAIDA pada artefak, *learning path*, paper promosi, dan showcase 5 menit. |
+| **Kolaborasi dan *peer review*** | 20% | Umpan balik substantif pada PR tim lain dan respons revisi. |
+| **Kualitas / kegunaan artefak** | 20% | Lolos *Quality Gate*, reproduksibilitas contoh, dan hasil *user test*. |
+| **Refleksi dan integritas AI** | 10% | Atribusi AI jujur, kepatuhan privasi/sitasi, dan refleksi individu. |
+
+## Checklist Pra-Pull Request
+
+Sebelum Ketua Kelompok menekan tombol **Create pull request**, pastikan seluruh butir berikut terpenuhi:
+
+- [ ] ID, kode `TT.JJ.NN`, dan pemilik sesuai `ARTIFACT_REGISTER.csv`.
+- [ ] Tidak ada placeholder `[ISI ...]` yang tertinggal pada bagian inti.
+- [ ] Seluruh fakta dan referensi telah diverifikasi ke sumber primer nyata.
+- [ ] Contoh kode/prompt/langkah praktikum sudah diuji nyata dan hasilnya dicatat.
+- [ ] Penggunaan AI dan keterbatasannya dijelaskan secara jujur.
+- [ ] Bebas data pribadi responden, API key, token, atau materi tanpa izin.
+- [ ] `python scripts/check_artifacts.py` dan `python scripts/check_portal.py` lulus (`PASS`).
+- [ ] Meminta minimal 1 reviewer dari **tim berbeda**.
+
+## Glosarium Singkat
+
+- **Artefak:** Satu unit karya akademik di `topics/` berupa *Knowledge*, *Skills*, *AI Prompts*, atau *Case Study*.
+- **Branch:** Ruang kerja Git terpisah untuk mengerjakan satu artefak tanpa mengganggu branch `main`.
+- ***Learning Path*:** Alur belajar per tema yang merangkai 7 artefak secara berurutan lengkap dengan TAIDA dan asesmen.
+- ***Pull Request* (PR):** Usulan penggabungan perubahan branch ke `main` yang wajib melewati *peer review* dan cek otomatis.
+- ***Quality Gate*:** Daftar syarat mutu minimum sebelum artefak dapat disetujui dan dipublikasikan.
+- **TAIDA:** Kerangka komunikasi persuasif (*Target, Attention, Interest, Desire, Action*).
+- ***Triune Intelligence*:** Sinergi kecerdasan individu, kecerdasan kolektif, dan kecerdasan artifisial.
+
+## Indeks Berkas Pendukung pada Buku Ini
+
+Untuk memudahkan penggunaan langsung, seluruh prompt dan checklist siap salin juga disimpan di folder pendukung proyek buku ini:
+
+- `prompts/01-peran-chatbot.md` — Prompt 3 peran chatbot (Orkestrator, Penulis, Reviewer).
+- `prompts/02-enam-tahap-artefak.md` — Prompt 6 tahap pengerjaan (Draf *Learning Path* s.d. Finalisasi).
+- `prompts/03-paper-taida-dan-slide.md` — Prompt paper promosi TAIDA dan slide-deck 5 slide + diagram Mermaid.
+- `templates/checklist-quality-gate-dan-pr.md` — Checklist gabungan *Quality Gate*, *Peer Review*, *User Test*, dan PR.

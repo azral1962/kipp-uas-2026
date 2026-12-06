@@ -1,0 +1,45 @@
+# Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI
+
+## Proses 5 Tahap Menghasilkan Artefak Berkualitas Tinggi
+
+Agar isi 48 dokumen bukan sekadar teks generik hasil AI, tim disarankan menerapkan proses kolaboratif **5 tahap *Human-in-the-Loop***:
+
+```{mermaid}
+flowchart LR
+    T1["1. Grounding Manusia\n(Wawancara & Sumber Primer)"] --> T2["2. Orkestrasi\n(Blueprint & TAIDA)"]
+    T2 --> T3["3. Drafting Terverifikasi\n(Penulis + Uji Nyata)"]
+    T3 --> T4["4. Adversarial Review\n(AI Reviewer + Tim Lain)"]
+    T4 --> T5["5. User Test & Finalisasi\n(2 Pengguna Luar Tim)"]
+```
+
+1. ***Grounding* oleh Manusia (Sebelum pakai AI):** Wawancarai minimal 3 calon pengguna (tanpa data pribadi) dan kumpulkan 2–5 sumber primer nyata (buku, paper ber-DOI, dokumentasi resmi). Berikan sumber asli sebagai masukan—jangan meminta AI mengarang referensi dari ingatan.
+2. **Orkestrasi & Blueprint Tema:** Gunakan peran **Chatbot Orkestrator** untuk menyelaraskan ruang lingkup 7 artefak + 1 *learning path* dalam satu tema agar bebas tumpang tindih.
+3. **Drafting Terverifikasi:** Gunakan **Chatbot Penulis** berdasarkan *brief* dan sumber primer nyata. Manusia wajib mencoba langsung semua langkah tutorial, prompt, atau kode, lalu mencatat output nyata dan batasannya.
+4. **Audit Kritis (*Adversarial Review*):** Gunakan **Chatbot Reviewer** di **sesi chat terpisah** (agar objektif) untuk mengaudit draf terhadap *Quality Gate*, lalu lanjutkan dengan *peer review* nyata oleh **tim lain** melalui GitHub Pull Request.
+5. **Uji Pengguna (*User Test*) & Finalisasi:** Minta minimal **2 pengguna di luar tim** mencoba paket artefak, catat bagian yang membingungkan, perbaiki draf, lengkapi catatan etika AI, jalankan validasi lokal, lalu ajukan merge.
+
+## Tiga Peran Chatbot Pendamping
+
+| Peran | Tujuan Utama | Sesi Chat |
+|---|---|---|
+| **Orkestrator** | Merancang *content brief*, pemetaan TAIDA, batas ruang lingkup antar-artefak. | Awal per tema/artefak |
+| **Penulis** | Menyusun draf `.qmd` terstruktur dari *brief* & sumber nyata tanpa halusinasi. | Sesi penulisan |
+| **Reviewer** | Mengaudit draf secara kritis sesuai `QUALITY_GATE.md` dan `check_artifacts.py`. | **Wajib sesi chat baru** |
+
+## Aturan Integritas, Privasi, & Atribusi AI
+
+- **Dilarang mengarang sitasi, DOI, statistik, atau hasil eksperimen.** Jika bukti belum tersedia, gunakan penanda eksplisit seperti `[PERLU VERIFIKASI SUMBER]` atau `[ISI SETELAH UJI NYATA]`.
+- **Dilarang mengunggah data sensitif:** password, API key, access token, nama/identitas responden wawancara, transkrip privat, atau dokumen berhak cipta tanpa izin.
+- **Atribusi transparan:** Setiap artefak wajib mengisi field `ai_usage` pada YAML serta dua bagian wajib: `## Catatan penggunaan AI dan etika` dan `## Peer review, uji pengguna, dan refleksi`.
+
+## Standar *Quality Gate* Publikasi
+
+Sebuah artefak hanya boleh dinaikkan statusnya dari `draft` ke `reviewed` dan di-merge oleh koordinator bila seluruh kriteria berikut terpenuhi:
+
+- Identitas, penulis, tujuan, dan target pengguna jelas.
+- Definisi atau klaim dapat diverifikasi ke sumber nyata.
+- Contoh input-output / demonstrasi telah diuji pada kondisi nyata.
+- Hasil AI diperiksa manusia; peran AI dan keterbatasannya dinyatakan jujur.
+- Bebas informasi sensitif, karya tanpa izin, atau API key.
+- Minimal 1 umpan balik substantif dari **reviewer tim lain** telah ditindaklanjuti.
+- Latihan/asesmen tersedia dan telah dicoba oleh **pengguna uji luar tim**.

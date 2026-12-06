@@ -1,0 +1,32 @@
+{
+  "index.qmd": {
+    "index.html": "30b8d346"
+  },
+  "chapters/01-pengenalan-proyek.qmd": {
+    "01-pengenalan-proyek.html": "97871855"
+  },
+  "chapters/02-anatomi-repositori.qmd": {
+    "02-anatomi-repositori.html": "9d484b16"
+  },
+  "chapters/03-learning-path-dan-urutan.qmd": {
+    "03-learning-path-dan-urutan.html": "09f152e8"
+  },
+  "chapters/04-penjaminan-mutu-dan-etika-ai.qmd": {
+    "04-penjaminan-mutu-dan-etika-ai.html": "c1d2c7af"
+  },
+  "chapters/05-kitab-prompt-artefak.qmd": {
+    "05-kitab-prompt-artefak.html": "161ca06c"
+  },
+  "chapters/06-diseminasi-paper-dan-slide.qmd": {
+    "06-diseminasi-paper-dan-slide.html": "53983ccc"
+  },
+  "chapters/07-sop-github-dan-build-lokal.qmd": {
+    "07-sop-github-dan-build-lokal.html": "f8e4ddc3"
+  },
+  "chapters/08-penilaian-dan-lampiran.qmd": {
+    "08-penilaian-dan-lampiran.html": "59b19005"
+  },
+  "references.qmd": {
+    "references.html": "4efbde32"
+  }
+}

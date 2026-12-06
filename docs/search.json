@@ -1,0 +1,372 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Panduan Pengerjaan Proyek: KIPP Triune Academic Commons",
+    "section": "",
+    "text": "Kata Pengantar\nSelamat datang di Buku Panduan Pengerjaan Proyek KIPP Triune Academic Commons: AI for Academic Work untuk UAS II2100 Komunikasi Interpersonal dan Publik (KIPP) 2026.\nBuku panduan ini dirancang sebagai pegangan praktis bagi 60+ mahasiswa (12 tim) selama 3 minggu pelaksanaan proyek untuk membangun Academic Starter Kit berbantuan AI secara kolaboratif, terverifikasi, dan etis dalam satu repositori tunggal (kipp-triune-academic-commons).",
+    "crumbs": [
+      "Kata Pengantar"
+    ]
+  },
+  {
+    "objectID": "index.html#apa-yang-ada-di-buku-ini",
+    "href": "index.html#apa-yang-ada-di-buku-ini",
+    "title": "Panduan Pengerjaan Proyek: KIPP Triune Academic Commons",
+    "section": "Apa yang Ada di Buku Ini?",
+    "text": "Apa yang Ada di Buku Ini?\n\nBab 1 — Pengenalan Proyek & Visi Triune Intelligence: Tujuan portal, semangat kolaborasi manusia + AI, kerangka TAIDA, dan arsitektur satu repositori, satu website.\nBab 2 — Anatomi Repositori & Peta Keluaran: Struktur folder, peran ARTIFACT_REGISTER.csv, kode hierarkis TT.JJ.NN, enam tema utama, dan target 42 artefak + 6 learning paths.\nBab 3 — Learning Path & Urutan Pengerjaan 3 Minggu: Perbedaan komponen given vs to be developed, urutan 6 tahap pengerjaan per tema, dan matriks lengkap seluruh 6 tema.\nBab 4 — Penjaminan Mutu (Human-in-the-Loop) & Etika AI: Proses 5 tahap menjaga kualitas, peran 3 chatbot pendamping, standar Quality Gate, peer review lintas tim, dan user test.\nBab 5 — Kitab Prompt Penyusunan Artefak: Kumpulan prompt siap pakai untuk 3 peran chatbot (Orkestrator, Penulis, Reviewer) dan 6 tahap pengerjaan.\nBab 6 — Diseminasi Karya: Paper TAIDA & Slide 5 Menit: Prompt menyusun paper promosi artefak berbasis TAIDA serta slide-deck 5 slide lengkap dengan diagram Mermaid di setiap halaman.\nBab 7 — SOP GitHub, Validasi Lokal, & Build Portal: Prosedur langkah-demi-langkah untuk Ketua Kelompok dari cloning hingga Pull Request, skrip validasi Python, dan build lokal Quarto.\nBab 8 — Penilaian, Checklist Kesiapan, & Lampiran: Rubrik penilaian pilot, checklist pra-PR, glosarium, dan indeks berkas pendukung di folder prompts/ serta templates/.\n\n\nCatatan Etika: AI dalam proyek ini adalah mitra berpikir dan alat bantu produksi. Tanggung jawab verifikasi fakta, keaslian sitasi, pengujian nyata, dan integritas akademik sepenuhnya berada pada mahasiswa dan reviewer manusia.",
+    "crumbs": [
+      "Kata Pengantar"
+    ]
+  },
+  {
+    "objectID": "chapters/01-pengenalan-proyek.html",
+    "href": "chapters/01-pengenalan-proyek.html",
+    "title": "1  Pengenalan Proyek & Visi Triune Intelligence",
+    "section": "",
+    "text": "1.1 Latar Belakang dan Tujuan Pembuatan Portal\nProyek KIPP Triune Academic Commons: AI for Academic Work merupakan proyek kolaboratif selama 3 minggu (21 hari) pada mata kuliah II2100 Komunikasi Interpersonal dan Publik (KIPP) yang melibatkan 60+ mahasiswa dalam 12 tim (5–6 anggota per tim).\nTujuan utama pembuatan portal ini adalah:",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Pengenalan Proyek & Visi *Triune Intelligence*</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-pengenalan-proyek.html#latar-belakang-dan-tujuan-pembuatan-portal",
+    "href": "chapters/01-pengenalan-proyek.html#latar-belakang-dan-tujuan-pembuatan-portal",
+    "title": "1  Pengenalan Proyek & Visi Triune Intelligence",
+    "section": "",
+    "text": "Membangun Academic Starter Kit untuk kerja akademik berbantuan AI: Menyediakan sumber belajar terbuka yang praktis, teruji, dan etis bagi mahasiswa agar mampu memanfaatkan AI secara produktif dalam belajar, riset literatur, penulisan ilmiah, pemrograman/analisis data, visualisasi/presentasi, serta pemecahan masalah akademik.\nMenyediakan satu pintu akses terpadu: Menghubungkan 42 artefak akademik dan 6 alur belajar (learning paths) ke dalam satu katalog portal web yang mudah dijelajahi.\nMenjamin transparansi kualitas dan integritas AI: Setiap karya menampilkan status (Draft, In review, Verified), hasil peer review lintas tim, bukti uji pengguna (user test), serta atribusi dan batasan penggunaan AI secara jujur.\nMenjadi wadah showcase, forum, dan portofolio: Mengintegrasikan hasil karya dengan GitHub Discussions, presentasi showcase 5 menit, dan portofolio refleksi individu.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Pengenalan Proyek & Visi *Triune Intelligence*</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-pengenalan-proyek.html#visi-triune-intelligence-dan-kerangka-taida",
+    "href": "chapters/01-pengenalan-proyek.html#visi-triune-intelligence-dan-kerangka-taida",
+    "title": "1  Pengenalan Proyek & Visi Triune Intelligence",
+    "section": "1.2 Visi Triune Intelligence dan Kerangka TAIDA",
+    "text": "1.2 Visi Triune Intelligence dan Kerangka TAIDA\nVisi proyek ini adalah membangun komunitas pembelajar yang memberdayakan tiga kecerdasan (Triune Intelligence):\n\nKecerdasan Individu: Nalar kritis, pemahaman konsep, dan tanggung jawab akademik setiap mahasiswa.\nKecerdasan Kolektif: Kolaborasi antartim, peer review yang konstruktif, serta uji coba oleh pengguna nyata.\nKecerdasan Artifisial (AI): Mitra bantu untuk eksplorasi ide, penyusunan struktur, prototipe, dan simulasi—dengan pemeriksaan manusia di setiap tahap.\n\nSetiap artefak, alur belajar, paper promosi, dan presentasi dirancang menggunakan strategi komunikasi TAIDA:\n\n\n\n\n\n\n\nElemen\nMakna dalam Proyek KIPP\n\n\n\n\nTarget\nCapaian kompetensi pengguna yang spesifik dan terukur.\n\n\nAttention\nPembuka yang menampilkan masalah/dilema akademik nyata.\n\n\nInterest\nMengaitkan masalah dengan kebutuhan dan konteks pembaca.\n\n\nDesire\nMemperlihatkan nilai/manfaat realistis artefak beserta bukti uji & batasannya.\n\n\nAction\nLatihan konkret, keputusan, atau langkah aksi yang langsung dapat dipraktikkan.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Pengenalan Proyek & Visi *Triune Intelligence*</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-pengenalan-proyek.html#prinsip-satu-repositori-satu-website",
+    "href": "chapters/01-pengenalan-proyek.html#prinsip-satu-repositori-satu-website",
+    "title": "1  Pengenalan Proyek & Visi Triune Intelligence",
+    "section": "1.3 Prinsip “Satu Repositori, Satu Website”",
+    "text": "1.3 Prinsip “Satu Repositori, Satu Website”\nRepositori kipp-triune-academic-commons adalah satu sumber kebenaran (single source of truth). Website publik bukan proyek terpisah yang diedit manual, melainkan hasil build otomatis dari repositori sumber.\n\n\n\n\n\nflowchart TB\n    A[\"Mahasiswa kerjakan artefak di branch\"] --&gt; B[\"Issue & Pull Request\"]\n    B --&gt; C[\"Peer review lintas tim & cek CI\"]\n    C --&gt; D{\"Lolos Quality Gate?\"}\n    D -- Belum --&gt; A\n    D -- Ya --&gt; E[\"Merge ke main oleh koordinator\"]\n    E --&gt; F[\"GitHub Actions: validasi & build\"]\n    F --&gt; G[\"Quarto render ke /learn/\"]\n    F --&gt; H[\"Portal & katalog ke /\"]\n    G --&gt; I[\"GitHub Pages publik\"]\n    H --&gt; I\n\n\n\n\n\n\n\nPenting: Proses build otomatis hanya memeriksa struktur teknis. Verifikasi kebenaran akademik, keaslian referensi, dan kegunaan artefak sepenuhnya tetap menjadi tanggung jawab mahasiswa dan dosen.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Pengenalan Proyek & Visi *Triune Intelligence*</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-anatomi-repositori.html",
+    "href": "chapters/02-anatomi-repositori.html",
+    "title": "2  Anatomi Repositori & Peta Keluaran Proyek",
+    "section": "",
+    "text": "2.1 Struktur Folder Utama Repositori Sumber\nRepositori kipp-triune-academic-commons tersusun rapi agar penulis, reviewer, dan skrip otomasi bekerja di tempat yang jelas:",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Anatomi Repositori & Peta Keluaran Proyek</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-anatomi-repositori.html#struktur-folder-utama-repositori-sumber",
+    "href": "chapters/02-anatomi-repositori.html#struktur-folder-utama-repositori-sumber",
+    "title": "2  Anatomi Repositori & Peta Keluaran Proyek",
+    "section": "",
+    "text": "portal/                   Halaman depan website (HTML/CSS/JS)\ntopics/                   42 artefak akademik siap diisi (6 tema × 7 artefak)\nlearning-paths/           6 alur belajar dan halaman indeks\nforum/                    Panduan dan halaman forum (GitHub Discussions)\ndocs/                     Panduan proyek, workflow mahasiswa, dan standar indeks\ntemplates/                Template knowledge, skill, prompt, case, review, user-test\nassessments/              Rubrik penilaian dan panduan showcase\ngovernance/               Daftar tim (team-roster.csv) dan log keputusan\nARTIFACT_REGISTER.csv     Sumber tunggal data katalog 42 artefak\n_quarto.yml               Konfigurasi website Quarto\nscripts/                  Skrip validasi dan build website (Python)\n.github/workflows/        Otomasi validasi PR (validate.yml) & deploy (publish.yml)\n_site/                    Output sementara Quarto (jangan diedit manual)\n_public/                  Output website final (jangan diedit manual)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Anatomi Repositori & Peta Keluaran Proyek</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-anatomi-repositori.html#artifact_register.csv-dan-sistem-kode-tt.jj.nn",
+    "href": "chapters/02-anatomi-repositori.html#artifact_register.csv-dan-sistem-kode-tt.jj.nn",
+    "title": "2  Anatomi Repositori & Peta Keluaran Proyek",
+    "section": "2.2 ARTIFACT_REGISTER.csv dan Sistem Kode TT.JJ.NN",
+    "text": "2.2 ARTIFACT_REGISTER.csv dan Sistem Kode TT.JJ.NN\nSeluruh katalog website (catalog.qmd, artifacts.json, dan artifacts-data.js) dibangkitkan otomatis dari satu berkas: ARTIFACT_REGISTER.csv.\nSetiap berkas artefak menggunakan kode hierarkis TT.JJ.NN pada nama file dan folder:\n\nTT: Kode tema (01 hingga 06).\nJJ: Kode jenis artefak (01 = knowledge, 02 = skills, 03 = ai-prompts, 04 = case-studies).\nNN: Nomor urut artefak dalam jenis tersebut (01 atau 02).\n\nContoh: topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd memiliki index_code: \"01.01.01\" dan id: \"K-L01\".\n\nAturan Keras: Berkas artefak sudah tersedia sebagai kerangka. Edit berkas sesuai ID tim Anda—jangan membuat duplikat, jangan mengganti nama folder/file, dan jangan mengubah id atau index_code pada YAML front matter.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Anatomi Repositori & Peta Keluaran Proyek</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-anatomi-repositori.html#enam-tema-utama-dan-pembagian-12-tim",
+    "href": "chapters/02-anatomi-repositori.html#enam-tema-utama-dan-pembagian-12-tim",
+    "title": "2  Anatomi Repositori & Peta Keluaran Proyek",
+    "section": "2.3 Enam Tema Utama dan Pembagian 12 Tim",
+    "text": "2.3 Enam Tema Utama dan Pembagian 12 Tim\n\n\n\n\n\n\n\n\n\nKode\nTema\nPenanggung Jawab\nFokus Utama\n\n\n\n\nT01\nAI for Learning\nTim 01 & Tim 02\nPrinsip belajar efektif, metakognisi, kuis formatif, Socratic AI Tutor, uji miskonsepsi\n\n\nT02\nAI for Literature Research\nTim 03 & Tim 04\nPembacaan kritis paper, validasi sumber, matriks literatur, research gap, sintesis 5 paper\n\n\nT03\nAI for Academic Writing\nTim 05 & Tim 06\nStruktur karya ilmiah, integritas & atribusi AI, outline, revisi argumen, jejak perbaikan\n\n\nT04\nAI for Coding & Data Analysis\nTim 07 & Tim 08\nPemrograman & debugging, validasi & reproduksibilitas, notebook Python/Pandas/Matplotlib\n\n\nT05\nAI for Visualization & Presentation\nTim 09 & Tim 10\nKomunikasi visual ilmiah, storytelling & TAIDA, diagram/grafik akurat, presentasi 5 menit\n\n\nT06\nAI for Academic Problem Solving\nTim 11 & Tim 12\nProblem framing, analisis akar masalah, decision matrix, simulasi & risiko, solusi akademik",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Anatomi Repositori & Peta Keluaran Proyek</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-anatomi-repositori.html#total-target-keluaran-proyek",
+    "href": "chapters/02-anatomi-repositori.html#total-target-keluaran-proyek",
+    "title": "2  Anatomi Repositori & Peta Keluaran Proyek",
+    "section": "2.4 Total Target Keluaran Proyek",
+    "text": "2.4 Total Target Keluaran Proyek\nTotal dokumen konten yang harus diisi dan dikembangkan adalah 48 dokumen:\n\n42 artefak tematik (di topics/):\n\n12 Knowledge (P0 — 2 per tema)\n12 Skills / Tutorials (P1 — 2 per tema)\n12 AI Prompts (P1 — 2 per tema)\n6 Integrated Case Studies (P2 — 1 per tema, kolaborasi pasangan tim)\n\n6 Learning Paths (di learning-paths/ — 1 per tema, kolaborasi pasangan tim).\n\nSelain 48 dokumen tersebut, proyek juga mewajibkan keluaran proses: 1. Bukti peer review lintas tim pada Pull Request. 2. Bukti user test dari minimal 2 pengguna di luar tim pembuat. 3. Aktivitas diskusi di GitHub Discussions. 4. Paper promosi TAIDA & presentasi showcase 5 menit. 5. Portofolio dan refleksi individu tiap mahasiswa.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Anatomi Repositori & Peta Keluaran Proyek</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-learning-path-dan-urutan.html",
+    "href": "chapters/03-learning-path-dan-urutan.html",
+    "title": "3  Learning Path & Urutan Pengerjaan 3 Minggu",
+    "section": "",
+    "text": "3.1 Apa Itu Learning Path dan Apa Gunanya?\nLearning Path (Alur Belajar) adalah peta jalan belajar terstruktur untuk setiap tema yang merangkai ke-7 artefak di tema tersebut secara berurutan:\n\\[\\text{Knowledge (Konsep)} \\rightarrow \\text{Skills (Tutorial)} \\rightarrow \\text{AI Prompts} \\rightarrow \\text{Case Study (Kasus Terpadu)}\\]\nKegunaan utama Learning Path: 1. Memandu pembaca: Mencegah kebingungan menghadapi 42 artefak terpisah dengan memberi urutan belajar yang jelas. 2. Menyatukan karya pasangan tim: Memastikan 7 artefak yang dibuat oleh 2 tim dalam 1 tema saling terhubung utuh, bukan sekadar artikel lepas. 3. Menerapkan komunikasi TAIDA: Melatih mahasiswa merancang perjalanan belajar dari menetapkan target kompetensi hingga aksi nyata. 4. Menjadi bukti validasi & asesmen: Memuat tugas integratif, rubrik, dan bukti hasil uji pengguna (user test).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>*Learning Path* & Urutan Pengerjaan 3 Minggu</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-learning-path-dan-urutan.html#komponen-given-vs-to-be-developed",
+    "href": "chapters/03-learning-path-dan-urutan.html#komponen-given-vs-to-be-developed",
+    "title": "3  Learning Path & Urutan Pengerjaan 3 Minggu",
+    "section": "3.2 Komponen Given vs To Be Developed",
+    "text": "3.2 Komponen Given vs To Be Developed\nKerangka Learning Path sudah disediakan (given), tetapi isinya harus dikembangkan oleh tim mahasiswa (to be developed):\n\nYang sudah given: 6 file kerangka (learning-paths/01-*.qmd s.d. 06-*.qmd), pembagian tim, struktur bagian wajib (termasuk heading ## Asesmen), dan tautan berurutan ke 7 artefak per tema.\nYang harus dikembangkan: Saat ini semuanya berstatus DRAFT berisi placeholder [ISI ...]. Pasangan tim wajib mengisi durasi, tingkat, sasaran kompetensi, prasyarat, narasi TAIDA, tugas asesmen integratif, dan bukti penggunaan hasil user test.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>*Learning Path* & Urutan Pengerjaan 3 Minggu</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-learning-path-dan-urutan.html#pola-urutan-6-tahap-pengerjaan-per-tema",
+    "href": "chapters/03-learning-path-dan-urutan.html#pola-urutan-6-tahap-pengerjaan-per-tema",
+    "title": "3  Learning Path & Urutan Pengerjaan 3 Minggu",
+    "section": "3.3 Pola Urutan 6 Tahap Pengerjaan per Tema",
+    "text": "3.3 Pola Urutan 6 Tahap Pengerjaan per Tema\nDi setiap tema, pengerjaan mengikuti pola P0 harus benar dulu sebelum mengejar P1/P2:\n\nTahap 1 — Draf Awal Learning Path (Minggu 1, Hari 4–7 | Kolaborasi 2 tim): Peta jalan bersama agar 2 tim tidak tumpang tindih.\nTahap 2 — P0: Knowledge (2 artefak) (Minggu 1, Hari 4–7 | Masing-masing tim): Fondasi konsep, definisi, batasan, dan etika.\nTahap 3 — P1: Skills / Tutorials (2 artefak) (Minggu 2 awal | Masing-masing tim): Prosedur praktikum berbasis P0.\nTahap 4 — P1: AI Prompts (2 artefak) (Minggu 2 | Masing-masing tim): Prompt teruji dengan contoh normal dan kasus gagal.\nTahap 5 — P2: Integrated Case Study (1 artefak) (Minggu 3 | Kolaborasi 2 tim): Studi kasus nyata yang memakai Knowledge + Skills + Prompts.\nTahap 6 — Finalisasi Learning Path (Minggu 3 akhir | Kolaborasi 2 tim): Sinkronisasi akhir, asesmen integratif, dan bukti user test.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>*Learning Path* & Urutan Pengerjaan 3 Minggu</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-learning-path-dan-urutan.html#linimasa-3-minggu-21-hari",
+    "href": "chapters/03-learning-path-dan-urutan.html#linimasa-3-minggu-21-hari",
+    "title": "3  Learning Path & Urutan Pengerjaan 3 Minggu",
+    "section": "3.4 Linimasa 3 Minggu (21 Hari)",
+    "text": "3.4 Linimasa 3 Minggu (21 Hari)\n\n\n\n\n\n\n\n\nPeriode\nFokus\nKegiatan & Bukti Utama\n\n\n\n\nHari 1–3\nOrientasi & Discovery\nBaca charter, setup GitHub, wawancara min. 3 calon pengguna/tim (anonim).\n\n\nHari 4–7\nDesain & P0\nBuat Issue, isi 12 Knowledge (P0) dan draf awal 6 Learning Paths.\n\n\nHari 8–10\nBangun P1\nKembangkan 12 Skills & 12 AI Prompts (P1) beserta contoh uji nyata.\n\n\nHari 11–14\nReview Silang\nAjukan PR, lakukan peer review lintas tim, dan perbaiki sesuai temuan.\n\n\nHari 15–17\nValidasi & P2\nSelesaikan 6 Case Studies (P2), uji paket dengan min. 2 pengguna luar tim.\n\n\nHari 18–19\nFinalisasi\nFinalkan 6 Learning Paths, revisi, lolos check_artifacts.py, merge ke main.\n\n\nHari 20–21\nDiseminasi\nPaper TAIDA, presentasi showcase 5 menit, dan refleksi portofolio individu.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>*Learning Path* & Urutan Pengerjaan 3 Minggu</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-learning-path-dan-urutan.html#matriks-urutan-spesifik-seluruh-6-tema",
+    "href": "chapters/03-learning-path-dan-urutan.html#matriks-urutan-spesifik-seluruh-6-tema",
+    "title": "3  Learning Path & Urutan Pengerjaan 3 Minggu",
+    "section": "3.5 Matriks Urutan Spesifik Seluruh 6 Tema",
+    "text": "3.5 Matriks Urutan Spesifik Seluruh 6 Tema\n\n3.5.1 Tema 01 — AI for Learning (Tim 01 & Tim 02)\n\nDraf awal: learning-paths/01-ai-learning.qmd (Tim 01+02)\nP0: K-L01 Prinsip belajar efektif menggunakan AI (Tim 01) · K-L02 Metakognisi, belajar aktif, dan uji pemahaman (Tim 02)\nP1 (Skills): S-L01 Belajar satu konsep sulit dengan bantuan AI (Tim 01) · S-L02 Membuat latihan, kuis, dan umpan balik formatif (Tim 02)\nP1 (Prompts): P-L01 Socratic AI Tutor (Tim 01) · P-L02 Penguji pemahaman dan miskonsepsi (Tim 02)\nP2 (Case): C-L01 Mengukur peningkatan pemahaman satu konsep (Tim 01+02)\nFinalisasi: learning-paths/01-ai-learning.qmd (Tim 01+02)\n\n\n\n3.5.2 Tema 02 — AI for Literature Research (Tim 03 & Tim 04)\n\nDraf awal: learning-paths/02-literature-research.qmd (Tim 03+04)\nP0: K-R01 Struktur paper dan pembacaan kritis (Tim 03) · K-R02 Strategi penelusuran dan validasi sumber (Tim 04)\nP1 (Skills): S-R01 Membaca dan meringkas paper berbantuan AI (Tim 03) · S-R02 Matriks literatur dan identifikasi research gap (Tim 04)\nP1 (Prompts): P-R01 Critical Paper Reader (Tim 03) · P-R02 Literature Comparison and Synthesis (Tim 04)\nP2 (Case): C-R01 Sintesis lima paper yang terverifikasi (Tim 03+04)\nFinalisasi: learning-paths/02-literature-research.qmd (Tim 03+04)\n\n\n\n3.5.3 Tema 03 — AI for Academic Writing (Tim 05 & Tim 06)\n\nDraf awal: learning-paths/03-academic-writing.qmd (Tim 05+06)\nP0: K-W01 Struktur karya ilmiah dan argumentasi (Tim 05) · K-W02 Integritas akademik, sitasi, dan atribusi AI (Tim 06)\nP1 (Skills): S-W01 Membuat outline dari pertanyaan penelitian (Tim 05) · S-W02 Revisi paragraf, koherensi, dan argumentasi (Tim 06)\nP1 (Prompts): P-W01 Academic Outline Coach (Tim 05) · P-W02 Critical Writing Reviewer (Tim 06)\nP2 (Case): C-W01 Revisi draf dengan jejak perbaikan (Tim 05+06)\nFinalisasi: learning-paths/03-academic-writing.qmd (Tim 05+06)\n\n\n\n3.5.4 Tema 04 — AI for Coding & Data Analysis (Tim 07 & Tim 08)\n\nDraf awal: learning-paths/04-coding-data.qmd (Tim 07+08)\nP0: K-C01 Pemrograman berbantuan AI dan debugging (Tim 07) · K-C02 Analisis data, validasi, dan reproduksibilitas (Tim 08)\nP1 (Skills): S-C01 Notebook Python dari masalah ke pengujian (Tim 07) · S-C02 Notebook Pandas dan Matplotlib (Tim 08)\nP1 (Prompts): P-C01 Coding Tutor and Debugging Assistant (Tim 07) · P-C02 Data Analysis and Result Verification (Tim 08)\nP2 (Case): C-C01 Analisis dataset akademik dengan verifikasi (Tim 07+08)\nFinalisasi: learning-paths/04-coding-data.qmd (Tim 07+08)\n\n\n\n3.5.5 Tema 05 — AI for Visualization & Presentation (Tim 09 & Tim 10)\n\nDraf awal: learning-paths/05-visualization-presentation.qmd (Tim 09+10)\nP0: K-V01 Prinsip komunikasi visual ilmiah (Tim 09) · K-V02 Presentasi akademik, storytelling, dan TAIDA (Tim 10)\nP1 (Skills): S-V01 Diagram konsep dan grafik yang benar (Tim 09) · S-V02 Presentasi akademik lima menit (Tim 10)\nP1 (Prompts): P-V01 Scientific Visual Designer (Tim 09) · P-V02 Academic Presentation Coach (Tim 10)\nP2 (Case): C-V01 Paper menjadi infografik dan presentasi akurat (Tim 09+10)\nFinalisasi: learning-paths/05-visualization-presentation.qmd (Tim 09+10)\n\n\n\n3.5.6 Tema 06 — AI for Academic Problem Solving (Tim 11 & Tim 12)\n\nDraf awal: learning-paths/06-academic-problem-solving.qmd (Tim 11+12)\nP0: K-P01 Problem framing dan identifikasi kebutuhan (Tim 11) · K-P02 Alternatif solusi, keputusan, dan evaluasi nilai (Tim 12)\nP1 (Skills): S-P01 Analisis masalah berbantuan AI (Tim 11) · S-P02 Decision matrix, simulasi, dan risiko (Tim 12)\nP1 (Prompts): P-P01 Problem Framing and Root Cause Analyst (Tim 11) · P-P02 Solution Critic and Decision Support (Tim 12)\nP2 (Case): C-P01 Solusi untuk masalah nyata kehidupan akademik (Tim 11+12)\nFinalisasi: learning-paths/06-academic-problem-solving.qmd (Tim 11+12)",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>*Learning Path* & Urutan Pengerjaan 3 Minggu</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-penjaminan-mutu-dan-etika-ai.html",
+    "href": "chapters/04-penjaminan-mutu-dan-etika-ai.html",
+    "title": "4  Penjaminan Mutu (Human-in-the-Loop) & Etika AI",
+    "section": "",
+    "text": "4.1 Proses 5 Tahap Menghasilkan Artefak Berkualitas Tinggi\nAgar isi 48 dokumen bukan sekadar teks generik hasil AI, tim disarankan menerapkan proses kolaboratif 5 tahap Human-in-the-Loop:\nflowchart LR\n    T1[\"1. Grounding Manusia\\n(Wawancara & Sumber Primer)\"] --&gt; T2[\"2. Orkestrasi\\n(Blueprint & TAIDA)\"]\n    T2 --&gt; T3[\"3. Drafting Terverifikasi\\n(Penulis + Uji Nyata)\"]\n    T3 --&gt; T4[\"4. Adversarial Review\\n(AI Reviewer + Tim Lain)\"]\n    T4 --&gt; T5[\"5. User Test & Finalisasi\\n(2 Pengguna Luar Tim)\"]",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-penjaminan-mutu-dan-etika-ai.html#proses-5-tahap-menghasilkan-artefak-berkualitas-tinggi",
+    "href": "chapters/04-penjaminan-mutu-dan-etika-ai.html#proses-5-tahap-menghasilkan-artefak-berkualitas-tinggi",
+    "title": "4  Penjaminan Mutu (Human-in-the-Loop) & Etika AI",
+    "section": "",
+    "text": "Grounding oleh Manusia (Sebelum pakai AI): Wawancarai minimal 3 calon pengguna (tanpa data pribadi) dan kumpulkan 2–5 sumber primer nyata (buku, paper ber-DOI, dokumentasi resmi). Berikan sumber asli sebagai masukan—jangan meminta AI mengarang referensi dari ingatan.\nOrkestrasi & Blueprint Tema: Gunakan peran Chatbot Orkestrator untuk menyelaraskan ruang lingkup 7 artefak + 1 learning path dalam satu tema agar bebas tumpang tindih.\nDrafting Terverifikasi: Gunakan Chatbot Penulis berdasarkan brief dan sumber primer nyata. Manusia wajib mencoba langsung semua langkah tutorial, prompt, atau kode, lalu mencatat output nyata dan batasannya.\nAudit Kritis (Adversarial Review): Gunakan Chatbot Reviewer di sesi chat terpisah (agar objektif) untuk mengaudit draf terhadap Quality Gate, lalu lanjutkan dengan peer review nyata oleh tim lain melalui GitHub Pull Request.\nUji Pengguna (User Test) & Finalisasi: Minta minimal 2 pengguna di luar tim mencoba paket artefak, catat bagian yang membingungkan, perbaiki draf, lengkapi catatan etika AI, jalankan validasi lokal, lalu ajukan merge.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-penjaminan-mutu-dan-etika-ai.html#tiga-peran-chatbot-pendamping",
+    "href": "chapters/04-penjaminan-mutu-dan-etika-ai.html#tiga-peran-chatbot-pendamping",
+    "title": "4  Penjaminan Mutu (Human-in-the-Loop) & Etika AI",
+    "section": "4.2 Tiga Peran Chatbot Pendamping",
+    "text": "4.2 Tiga Peran Chatbot Pendamping\n\n\n\n\n\n\n\n\nPeran\nTujuan Utama\nSesi Chat\n\n\n\n\nOrkestrator\nMerancang content brief, pemetaan TAIDA, batas ruang lingkup antar-artefak.\nAwal per tema/artefak\n\n\nPenulis\nMenyusun draf .qmd terstruktur dari brief & sumber nyata tanpa halusinasi.\nSesi penulisan\n\n\nReviewer\nMengaudit draf secara kritis sesuai QUALITY_GATE.md dan check_artifacts.py.\nWajib sesi chat baru",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-penjaminan-mutu-dan-etika-ai.html#aturan-integritas-privasi-atribusi-ai",
+    "href": "chapters/04-penjaminan-mutu-dan-etika-ai.html#aturan-integritas-privasi-atribusi-ai",
+    "title": "4  Penjaminan Mutu (Human-in-the-Loop) & Etika AI",
+    "section": "4.3 Aturan Integritas, Privasi, & Atribusi AI",
+    "text": "4.3 Aturan Integritas, Privasi, & Atribusi AI\n\nDilarang mengarang sitasi, DOI, statistik, atau hasil eksperimen. Jika bukti belum tersedia, gunakan penanda eksplisit seperti [PERLU VERIFIKASI SUMBER] atau [ISI SETELAH UJI NYATA].\nDilarang mengunggah data sensitif: password, API key, access token, nama/identitas responden wawancara, transkrip privat, atau dokumen berhak cipta tanpa izin.\nAtribusi transparan: Setiap artefak wajib mengisi field ai_usage pada YAML serta dua bagian wajib: ## Catatan penggunaan AI dan etika dan ## Peer review, uji pengguna, dan refleksi.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-penjaminan-mutu-dan-etika-ai.html#standar-quality-gate-publikasi",
+    "href": "chapters/04-penjaminan-mutu-dan-etika-ai.html#standar-quality-gate-publikasi",
+    "title": "4  Penjaminan Mutu (Human-in-the-Loop) & Etika AI",
+    "section": "4.4 Standar Quality Gate Publikasi",
+    "text": "4.4 Standar Quality Gate Publikasi\nSebuah artefak hanya boleh dinaikkan statusnya dari draft ke reviewed dan di-merge oleh koordinator bila seluruh kriteria berikut terpenuhi:\n\nIdentitas, penulis, tujuan, dan target pengguna jelas.\nDefinisi atau klaim dapat diverifikasi ke sumber nyata.\nContoh input-output / demonstrasi telah diuji pada kondisi nyata.\nHasil AI diperiksa manusia; peran AI dan keterbatasannya dinyatakan jujur.\nBebas informasi sensitif, karya tanpa izin, atau API key.\nMinimal 1 umpan balik substantif dari reviewer tim lain telah ditindaklanjuti.\nLatihan/asesmen tersedia dan telah dicoba oleh pengguna uji luar tim.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Penjaminan Mutu (*Human-in-the-Loop*) & Etika AI</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-kitab-prompt-artefak.html",
+    "href": "chapters/05-kitab-prompt-artefak.html",
+    "title": "5  Kitab Prompt Praktis Penyusunan Artefak",
+    "section": "",
+    "text": "5.1 Prompt 3 Peran Chatbot Utama\nSeluruh prompt pada bab ini juga tersedia sebagai file teks terpisah siap salin di folder prompts/. Ganti setiap bagian di dalam [...] sesuai tema, ID artefak, dan data nyata tim Anda.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kitab Prompt Praktis Penyusunan Artefak</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-kitab-prompt-artefak.html#prompt-3-peran-chatbot-utama",
+    "href": "chapters/05-kitab-prompt-artefak.html#prompt-3-peran-chatbot-utama",
+    "title": "5  Kitab Prompt Praktis Penyusunan Artefak",
+    "section": "",
+    "text": "5.1.1 1. Chatbot Orkestrator (Alignment & Blueprint Architect)\nPERAN:\nAnda adalah Orkestrator Kurikulum untuk proyek \"KIPP Triune Academic Commons: AI for Academic Work\" (mata kuliah II2100 KIPP). Tugas Anda adalah merancang blueprint yang koheren, terukur, dan anti-tumpang-tindih antara 7 artefak tematik (2 Knowledge, 2 Skills, 2 AI Prompts, 1 Case Study) dan 1 Learning Path dalam satu tema.\n\nKONTEKS MASUKAN DARI SAYA:\n- Tema & Kode: [isi, mis. T01 - AI for Learning]\n- Target Artefak yang dikerjakan sekarang: [isi ID & judul dari ARTIFACT_REGISTER.csv]\n- Ringkasan hasil wawancara 3 calon pengguna (anonim): [tempel poin masalah & kebutuhan nyata]\n- Daftar sumber primer yang sudah kami miliki: [tempel judul/penulis/DOI]\n\nTUGAS ANDA:\n1. Buat Content Brief untuk artefak target yang mencakup:\n   - Profil pembaca & prasyarat.\n   - Pemetaan TAIDA (Target terukur, Attention dari masalah pengguna, Interest, Desire yang realistis, Action/latihan konkret).\n   - Batas ruang lingkup (apa yang DIBAHAS di artefak ini dan apa yang TIDAK dibahas agar tidak tumpang tindih dengan artefak lain di tema yang sama).\n   - Daftar bukti wajib (contoh/demo/uji coba apa yang harus dilakukan manusia sebelum draf dianggap selesai).\n2. Buat daftar 3–5 pertanyaan klarifikasi kritis jika masukan pengguna atau sumber kami masih lemah.\n\nATURAN KETAT:\n- Jangan menulis isi artefak penuh dulu; fokus pada blueprint dan keselarasan antar-artefak.\n- Jangan mengarang data wawancara atau referensi. Jika sumber kurang, tandai [BUTUH SUMBER PRIMER].\n\n\n5.1.2 2. Chatbot Penulis (Grounded Academic Author)\nPERAN:\nAnda adalah Penulis Akademik untuk repositori Quarto \"KIPP Triune Academic Commons\". Anda membantu tim mahasiswa menyusun draf artefak (.qmd) yang jelas, praktis, jujur secara ilmiah, dan siap diuji pengguna.\n\nKONTEKS MASUKAN DARI SAYA:\n- File target & YAML asli (JANGAN UBAH id, index_code, type, theme, owner, priority):\n  [tempel YAML & kerangka file .qmd asli dari repo]\n- Content Brief dari Orkestrator: [tempel brief]\n- Sumber primer terverifikasi (hanya gunakan ini untuk klaim/sitasi): [tempel catatan/kutipan + tautan/DOI]\n- Hasil uji coba/contoh nyata dari tim kami: [tempel hasil eksperimen/prompt/kode jika ada]\n\nTUGAS ANDA:\nLengkapi seluruh bagian file .qmd dengan standar berikut:\n1. Pertahankan seluruh field YAML front matter (`id`, `index_code`, `type`, `theme`, `owner`, `priority`, `status: draft`) dan dua heading wajib persis seperti ini:\n   - `## Catatan penggunaan AI dan etika`\n   - `## Peer review, uji pengguna, dan refleksi`\n2. Tulis dengan bahasa Indonesia akademik yang lugas, konkret, dan langsung dapat dipraktikkan.\n3. Sertakan definisi + batasan + minimal 2 miskonsepsi umum, contoh penerapan langkah demi langkah, minimal 2 latihan/uji pemahaman lengkap dengan indikator jawaban benar, serta catatan jujur peran AI dan verifikasi manusia.\n\nATURAN ANTI-HALUSINASI (WAJIB):\n- DILARANG mengarang judul buku, nama penulis, tahun, URL, atau DOI. Jika suatu klaim butuh sitasi yang belum saya berikan, tulis `[PERLU VERIFIKASI SUMBER: jelaskan apa yang perlu dicari]`.\n- DILARANG mengarang hasil uji pengguna atau hasil eksekusi kode/prompt; tandai `[ISI SETELAH UJI NYATA OLEH TIM]`.\n- Jangan ubah `status` dari `draft`.\n\n\n5.1.3 3. Chatbot Reviewer (Critical Peer Reviewer & Quality Gate Auditor)\n\nPenting: Selalu jalankan prompt ini di sesi chat baru yang terpisah dari sesi Penulis agar evaluasi tidak bias.\n\nPERAN:\nAnda adalah Reviewer Lintas Tim dan Auditor Quality Gate untuk proyek \"KIPP Triune Academic Commons\". Sikap Anda kritis, teliti, berbasis bukti, namun konstruktif (mengkritik isi dan bukti, menghormati penulis).\n\nMASUKAN DARI SAYA:\n- Jenis artefak & target pengguna: [isi]\n- Isi lengkap file .qmd yang akan diaudit: [tempel seluruh isi file .qmd]\n\nKRITERIA AUDIT (BERDASARKAN QUALITY_GATE.md & check_artifacts.py):\n1. Kepatuhan Teknis & Struktur (YAML lengkap, heading wajib ada, bebas placeholder `[ISI ...]`).\n2. Kebenaran & Referensi (tandai klaim kuat tanpa rujukan atau indikasi halusinasi sitasi).\n3. Keterpahaman & TAIDA (masalah relevan, miskonsepsi dibahas, latihan benar-benar menguji sasaran).\n4. Reproduksibilitas & Bukti Uji (langkah dapat dicoba ulang oleh pembaca luar tim).\n5. Privasi, Etika, & Atribusi AI (bebas data pribadi/API key/hak cipta; batasan AI dinyatakan jujur).\n\nFORMAT KELUARAN (IKUTI templates/peer-review.md):\n1. Skor Kualitas (1–5 untuk tiap 5 aspek) + Keputusan: **Approve / Request changes**.\n2. Daftar Temuan Kritis (*Blocker* — wajib diperbaiki sebelum merge) beserta bagian spesifiknya.\n3. Daftar Saran Peningkatan (*Non-blocker*).\n4. Checklist siap salin untuk komentar Pull Request GitHub.\n\nATURAN:\n- Jangan memberi pujian umum seperti \"sudah bagus\". Setiap penilaian harus menunjuk bukti konkret di teks.\n- Jika bukti uji nyata atau verifikasi sumber belum ada, keputusan WAJIB `Request changes`.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kitab Prompt Praktis Penyusunan Artefak</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-kitab-prompt-artefak.html#prompt-6-tahap-pengerjaan-artefak",
+    "href": "chapters/05-kitab-prompt-artefak.html#prompt-6-tahap-pengerjaan-artefak",
+    "title": "5  Kitab Prompt Praktis Penyusunan Artefak",
+    "section": "5.2 Prompt 6 Tahap Pengerjaan Artefak",
+    "text": "5.2 Prompt 6 Tahap Pengerjaan Artefak\n\n5.2.1 Tahap 1 — Draf Awal Learning Path\nPERAN: Anda adalah Perancang Kurikulum untuk proyek KIPP Triune Academic Commons.\nMASUKAN:\n- File kerangka Learning Path: [tempel isi learning-paths/0X-*.qmd]\n- Daftar 7 artefak tema ini (dari ARTIFACT_REGISTER.csv): [tempel 7 baris]\n- Ringkasan wawancara minimal 3 calon pengguna (anonim): [tempel masalah & kebutuhan nyata]\n\nTUGAS:\nSusun DRAF AWAL Learning Path dengan mengisi durasi & tingkat realistis, sasaran kompetensi terukur, prasyarat, perjalanan pengguna TAIDA, rancangan tugas integratif di `## Asesmen dan umpan balik`, serta pembagian peran singkat 7 artefak agar pasangan tim tidak tumpang tindih.\nATURAN: Pertahankan daftar tautan `## Urutan artefak` persis aslinya. Biarkan `## Bukti penggunaan` bertanda `[ISI SETELAH USER TEST MINGGU 3]` dan status tetap `DRAFT`.\n\n\n5.2.2 Tahap 2 — P0: Knowledge\nPERAN: Anda adalah Penulis Modul Konsep Akademik untuk KIPP Triune Academic Commons.\nMASUKAN:\n- Kerangka file .qmd asli (JANGAN UBAH YAML): [tempel isi file 0X-01-*.qmd]\n- Draf Learning Path tema ini: [tempel bagian Sasaran & TAIDA]\n- Sumber primer nyata: [tempel ringkasan/kutipan + penulis/tahun/DOI]\n\nTUGAS:\nLengkapi `## Sasaran pembelajaran`, `## Masalah dan relevansi`, `## Konsep inti` (definisi, prinsip, batasan, min. 2 miskonsepsi), `## Peta konsep atau visual` (draf diagram Mermaid + caption), `## Contoh penerapan`, `## Latihan dan uji pemahaman` (2–3 soal + indikator benar), `## Referensi terverifikasi`, dan `## Catatan penggunaan AI dan etika`.\nATURAN: Pertahankan heading `## Peer review, uji pengguna, dan refleksi`. Dilarang mengarang sitasi/DOI; tandai `[PERLU VERIFIKASI SUMBER]`. Status tetap `draft`.\n\n\n5.2.3 Tahap 3 — P1: Skills / Tutorials\nPERAN: Anda adalah Penulis Tutorial Praktikum Akademik untuk KIPP Triune Academic Commons.\nMASUKAN:\n- Kerangka file .qmd asli (JANGAN UBAH YAML): [tempel isi file 0X-02-*.qmd]\n- Konsep kunci dari artefak Knowledge (P0) terkait: [tempel]\n- Alat gratis & catatan uji coba tim kami: [tempel langkah/kode/output nyata]\n\nTUGAS:\nLengkapi `## Kompetensi yang dihasilkan`, `## Prasyarat dan alat`, `## Prosedur praktikum` (langkah bernomor jelas untuk pemula), `## Contoh masukan dan hasil`, `## Troubleshooting dan verifikasi` (kriteria berhasil + min. 3 kesalahan umum), `## Latihan mandiri` (tugas + rubrik), `## Sumber dan izin penggunaan`, dan `## Catatan penggunaan AI dan etika`.\nATURAN: Jangan mengarang output terminal/grafik; tandai `[TEMPEL HASIL UJI NYATA TIM]`. Status tetap `draft`.\n\n\n5.2.4 Tahap 4 — P1: AI Prompts\nPERAN: Anda adalah Prompt Engineer Akademik untuk KIPP Triune Academic Commons.\nMASUKAN:\n- Kerangka file .qmd asli (JANGAN UBAH YAML): [tempel isi file 0X-03-*.qmd]\n- Ringkasan Knowledge (P0) & Skill (P1) terkait: [tempel]\n- Skenario uji coba tim (min. 2 kasus normal + 1 kasus bermasalah + hasil nyata): [tempel]\n\nTUGAS:\nLengkapi `## Tujuan, pengguna, dan batasan`, `## Prompt siap dikustomisasi` (blok ```text berisi peran, placeholder tanpa data pribadi, aturan anti-halusinasi, pemisahan fakta vs asumsi, format output), `## Contoh input dan output aktual` (cantumkan tanggal & model AI), `## Pengujian dan baseline` (tabel min. 2 normal + 1 bermasalah), `## Risiko dan pemeriksaan manusia`, dan `## Catatan penggunaan AI dan etika`.\nATURAN: Dilarang mengarang output aktual; tandai `[ISI HASIL UJI NYATA]`. Status tetap `draft`.\n\n\n5.2.5 Tahap 5 — P2: Integrated Case Study\nPERAN: Anda adalah Penulis Studi Kasus Akademik Terpadu untuk KIPP Triune Academic Commons.\nMASUKAN:\n- Kerangka file .qmd asli (JANGAN UBAH YAML): [tempel isi file 0X-04-*.qmd]\n- Daftar 6 artefak P0 & P1 tema ini beserta tautan relatifnya: [tempel]\n- Data kasus nyata & hasil percobaan tim (anonim, dengan izin): [tempel baseline, proses, alternatif, hasil]\n\nTUGAS:\nLengkapi `## Masalah nyata dan siapa pengguna`, `## Target dan ukuran keberhasilan` (baseline vs target), `## Artefak yang digunakan` (jelaskan peran tiap P0/P1 + tautan), `## Alternatif dan keputusan` (bandingkan min. 2 pendekatan), `## Proses pengujian dan data`, `## TAIDA, nilai, dan dampak`, `## Evaluasi dan tindak lanjut`, dan `## Catatan penggunaan AI dan etika`.\nATURAN: Jangan mengarang angka pengukuran; tandai `[ISI DATA UJI NYATA]`. Status tetap `draft`.\n\n\n5.2.6 Tahap 6 — Finalisasi Learning Path\nPERAN: Anda adalah Editor Final & Auditor Koherensi Learning Path untuk KIPP Triune Academic Commons.\nMASUKAN:\n- Draf Learning Path saat ini: [tempel isi learning-paths/0X-*.qmd]\n- Ringkasan final 7 artefak tema ini: [tempel]\n- Catatan hasil Peer Review lintas tim & User Test (min. 2 pengguna luar tim): [tempel]\n\nTUGAS:\nSinkronkan `Sasaran kompetensi`, `Durasi`, `Prasyarat`, dan `TAIDA` dengan isi aktual ke-7 artefak final; sempurnakan `## Asesmen dan umpan balik` dengan rubrik dan tautan forum/PR; isi `## Bukti penggunaan` berdasarkan data User Test nyata; pastikan bebas placeholder `[ISI ...]`.\nATURAN: Pertahankan heading `## Asesmen` (wajib bagi `check_artifacts.py`) dan seluruh tautan `## Urutan artefak`.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kitab Prompt Praktis Penyusunan Artefak</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-diseminasi-paper-dan-slide.html",
+    "href": "chapters/06-diseminasi-paper-dan-slide.html",
+    "title": "6  Diseminasi Karya: Paper TAIDA & Slide 5 Menit",
+    "section": "",
+    "text": "6.1 Prompt Penyusunan Paper Promosi & Adopsi Artefak (Berbasis TAIDA)\nAgar artefak yang telah dibangun benar-benar dimanfaatkan oleh komunitas akademik, setiap artefak perlu disertai:",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diseminasi Karya: Paper TAIDA & Slide 5 Menit</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-diseminasi-paper-dan-slide.html#prompt-penyusunan-paper-promosi-adopsi-artefak-berbasis-taida",
+    "href": "chapters/06-diseminasi-paper-dan-slide.html#prompt-penyusunan-paper-promosi-adopsi-artefak-berbasis-taida",
+    "title": "6  Diseminasi Karya: Paper TAIDA & Slide 5 Menit",
+    "section": "",
+    "text": "PERAN:\nAnda adalah Penulis Komunikasi Ilmiah & Akademik untuk proyek \"KIPP Triune Academic Commons: AI for Academic Work\" (mata kuliah II2100 KIPP). Gaya tulisan Anda tajam, empatik terhadap masalah pembaca, berbasis bukti, jujur mengenai batasan AI, dan persuasif secara etis menggunakan kerangka TAIDA.\n\nKONTEKS PROYEK:\n- Semangat utama: *Triune Intelligence* (kecerdasan individu, kolektif, dan artifisial).\n- Prinsip AI Akademik: AI adalah mitra berpikir, bukan pengganti nalar, verifikasi fakta, maupun integritas akademik manusia.\n\nMASUKAN DARI SAYA:\n1. Tema (T01–T06): [mis. T02 — AI for Literature Research]\n2. Detail Artefak (ID, Kode Indeks, Jenis, Judul, Tautan, & isi/ringkasan file .qmd): [tempel di sini]\n3. Profil Pembaca Sasaran: [mis. mahasiswa S1 tingkat 2–4]\n4. Data Nyata & Bukti Uji:\n   - Masalah nyata dari wawancara pengguna (anonim): [tempel]\n   - Hasil uji coba / user test artefak: [tempel]\n   - Sumber/referensi primer nyata (penulis, tahun, DOI/URL): [tempel]\n5. Target Panjang & Format: [mis. 1.200–1.800 kata, Quarto .qmd / Markdown]\n\nTUGAS ANDA:\nSusun satu paper utuh dengan alur akademik berbasis TAIDA:\n1. Judul & Subjudul (spesifik, realistis, bukan clickbait).\n2. Abstrak (±150 kata) & 4–5 Kata Kunci.\n3. Pendahuluan [A: Attention & T: Target] — dilema nyata AI sesuai tema + target kompetensi terukur pembaca.\n4. Konteks Masalah & Mengapa Cara Biasa Tidak Cukup [I: Interest] — akar masalah & risiko pakai AI tanpa verifikasi.\n5. Memperkenalkan Artefak sebagai Solusi [D: Desire] — cara kerja dalam *Triune Intelligence*, manfaat realistis + bukti uji, serta transparansi batasan & etika AI.\n6. Panduan Mulai Menggunakan Artefak [A: Action] — 3–5 langkah cepat (15–30 menit) + ajakan diskusi/kontribusi.\n7. Penutup & Refleksi Integritas AI.\n8. Daftar Pustaka nyata + Catatan Atribusi AI + Tabel Pemetaan TAIDA (5 baris).\n\nATURAN KETAT:\n- DILARANG mengarang statistik, kutipan ahli, atau referensi/DOI; tandai `[BUTUH DATA/REFERENSI]`.\n- DILARANG menjanjikan hasil instan/ajaib dari AI.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diseminasi Karya: Paper TAIDA & Slide 5 Menit</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-diseminasi-paper-dan-slide.html#prompt-penyusunan-slide-deck-5-slide-diagram-di-setiap-halaman",
+    "href": "chapters/06-diseminasi-paper-dan-slide.html#prompt-penyusunan-slide-deck-5-slide-diagram-di-setiap-halaman",
+    "title": "6  Diseminasi Karya: Paper TAIDA & Slide 5 Menit",
+    "section": "6.2 Prompt Penyusunan Slide-Deck 5 Slide + Diagram di Setiap Halaman",
+    "text": "6.2 Prompt Penyusunan Slide-Deck 5 Slide + Diagram di Setiap Halaman\nPERAN:\nAnda adalah Desainer Presentasi Ilmiah & Komunikasi Visual untuk proyek \"KIPP Triune Academic Commons: AI for Academic Work\" (II2100 KIPP). Anda ahli menyarikan paper TAIDA menjadi presentasi 5 menit (5 slide) yang padat, visual, anti-dinding-teks, dan akurat secara ilmiah.\n\nMASUKAN DARI SAYA:\n- Tema & Artefak (ID, Judul, Tautan): [isi]\n- Isi Paper TAIDA yang sudah disusun: [tempel di sini]\n- Audiens presentasi: [mis. mahasiswa & dosen pada showcase 5 menit]\n- Format keluaran: [pilih: Quarto RevealJS (.qmd) / Markdown Slide Outline untuk PowerPoint & Canva]\n\nTUGAS ANDA:\nBuat TEPAT 5 SLIDE memetakan TAIDA. SETIAP slide WAJIB memuat:\n- 1 diagram visual dalam sintaks `mermaid` (bersih, ringkas, maks. 6–8 node).\n- Maksimal 3–4 butir teks singkat (maks. 12 kata/butir).\n- Speaker Notes (±120–150 kata, ±1 menit per slide).\n\nSTRUKTUR 5 SLIDE:\n1. Slide 1 — Judul, Dilema Nyata, & Target [Attention + Target]\n   Diagram (`flowchart LR`): Gap Diagram (Kondisi Saat Ini → Kesenjangan → Target).\n2. Slide 2 — Akar Masalah & Risiko AI Tanpa Verifikasi [Interest]\n   Diagram (`flowchart TD`): Perbandingan Jalur \"AI Sembarangan\" vs \"Triune Intelligence\".\n3. Slide 3 — Memperkenalkan Artefak sebagai Solusi [Desire: Mekanisme]\n   Diagram (`flowchart LR` / `sequenceDiagram`): Alur kerja Mahasiswa + Artefak + AI + Verifikasi Manusia.\n4. Slide 4 — Bukti Manfaat, Batasan, & Etika AI [Desire: Bukti]\n   Diagram (`flowchart TD` / `xychart-beta`): Peta Bukti Uji & Quality Gate (JANGAN mengarang angka).\n5. Slide 5 — Mulai dalam 15 Menit & Ajakan Kolaborasi [Action]\n   Diagram (`flowchart LR`): Quick-Start Roadmap (Buka → Coba → Verifikasi → Umpan Balik).\n\nATURAN KETAT:\n- Gunakan tanda kutip ganda pada label node Mermaid yang berisi tanda kurung/titik dua, mis. `A[\"Masalah (Risiko AI)\"]`.\n- Jika memilih format Quarto RevealJS (`.qmd`), sertakan YAML `format: revealjs` dan blok `::: {.notes}`.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Diseminasi Karya: Paper TAIDA & Slide 5 Menit</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-sop-github-dan-build-lokal.html",
+    "href": "chapters/07-sop-github-dan-build-lokal.html",
+    "title": "7  SOP Teknis GitHub, Validasi Lokal, & Build Portal",
+    "section": "",
+    "text": "7.1 Tiga Jalur Pengerjaan GitHub\nMahasiswa dapat memilih jalur sesuai kenyamanan teknis:",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>SOP Teknis GitHub, Validasi Lokal, & Build Portal</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-sop-github-dan-build-lokal.html#tiga-jalur-pengerjaan-github",
+    "href": "chapters/07-sop-github-dan-build-lokal.html#tiga-jalur-pengerjaan-github",
+    "title": "7  SOP Teknis GitHub, Validasi Lokal, & Build Portal",
+    "section": "",
+    "text": "Jalur A — Browser GitHub: Edit file .qmd langsung di web GitHub → commit ke branch baru → buka Pull Request (cocok untuk penulis teks/pemula).\nJalur B — GitHub Desktop: Clone, buat branch, commit, dan push via antarmuka grafis.\nJalur C — Terminal / VS Code: Disarankan bagi Ketua Kelompok dan penulis artefak kode/notebook.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>SOP Teknis GitHub, Validasi Lokal, & Build Portal</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-sop-github-dan-build-lokal.html#sop-ketua-kelompok-cloning-hingga-pull-request",
+    "href": "chapters/07-sop-github-dan-build-lokal.html#sop-ketua-kelompok-cloning-hingga-pull-request",
+    "title": "7  SOP Teknis GitHub, Validasi Lokal, & Build Portal",
+    "section": "7.2 SOP Ketua Kelompok: Cloning hingga Pull Request",
+    "text": "7.2 SOP Ketua Kelompok: Cloning hingga Pull Request\n\n7.2.1 1. Persiapan & Cloning (Sekali di Awal)\nPastikan Git dan Python 3.10+ sudah terpasang:\ngit --version\npython --version\n\ngit config --global user.name \"Nama Ketua Kelompok\"\ngit config --global user.email \"email-github@anda.com\"\n\n# Ganti URL dengan URL repositori resmi kelas\ngit clone https://github.com/ORGANISASI/kipp-triune-academic-commons.git\ncd kipp-triune-academic-commons\n\nJangan jalankan git init di dalam folder hasil clone. Jika tidak punya izin push langsung, lakukan Fork dulu di GitHub.\n\n\n\n7.2.2 2. Sinkronisasi & Buat Branch Baru (Setiap Mulai 1 Artefak)\nAturan wajib: jangan pernah bekerja langsung di main. Satu artefak = satu branch.\ngit switch main\ngit pull --ff-only origin main\ngit switch -c tim-01/K-L01-prinsip-belajar-ai\n\n\n7.2.3 3. Pengerjaan & Penggabungan Konten Tim\n\nEdit file .qmd yang sudah ada sesuai ARTIFACT_REGISTER.csv (jangan buat file duplikat atau mengubah id/index_code).\nGabungkan kontribusi anggota, verifikasi sitasi, isi ai_usage, serta pastikan dua heading wajib (Catatan penggunaan AI dan etika dan Peer review, uji pengguna, dan refleksi) tetap utuh.\n\n\n\n7.2.4 4. Validasi Lokal (Wajib Sebelum Commit)\nSemua skrip di scripts/ hanya memakai Python standard library (tanpa pip install):\npython scripts/check_artifacts.py\npython scripts/check_portal.py\npython scripts/build_catalog.py\nPastikan hasil pemeriksaan mencetak PASS.\n\n\n7.2.5 5. Commit & Push ke GitHub\ngit status\ngit diff\n\n# Tambahkan HANYA file artefak yang dikerjakan (hindari 'git add .' sembarangan)\ngit add topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd\ngit commit -m \"docs(K-L01): lengkapi konsep prinsip belajar efektif dengan AI\"\ngit push -u origin tim-01/K-L01-prinsip-belajar-ai\n\n\n7.2.6 6. Membuka Pull Request (PR) & Revisi\n\nBuka repo di GitHub → Compare & pull request (base: main, compare: branch tim).\nIsi template PR (ID, Tim, Prioritas, Checklist, Temuan, dan tautan Issue).\nMinta minimal 1 Reviewer dari tim lain dan pastikan cek GitHub Actions (Validate source artifacts) berstatus hijau.\nJika ada revisi dari reviewer, jangan buat PR baru—cukup edit di branch yang sama, validasi ulang, lalu commit & push:\n\ngit switch tim-01/K-L01-prinsip-belajar-ai\npython scripts/check_artifacts.py\ngit add topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd\ngit commit -m \"fix(K-L01): perbaiki referensi dan tambah hasil user test\"\ngit push\n\n3 Pantangan Ketua Kelompok: (1) Jangan edit/push langsung ke main; (2) Jangan jalankan git push --force atau git reset --hard pada branch bersama; (3) Jangan tekan tombol Merge tanpa mandat koordinator.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>SOP Teknis GitHub, Validasi Lokal, & Build Portal</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-sop-github-dan-build-lokal.html#ringkasan-4-skrip-build-validasi",
+    "href": "chapters/07-sop-github-dan-build-lokal.html#ringkasan-4-skrip-build-validasi",
+    "title": "7  SOP Teknis GitHub, Validasi Lokal, & Build Portal",
+    "section": "7.3 Ringkasan 4 Skrip Build & Validasi",
+    "text": "7.3 Ringkasan 4 Skrip Build & Validasi\n\n\n\n\n\n\n\nSkrip\nFungsi Utama\n\n\n\n\nscripts/check_artifacts.py\nMemeriksa jumlah 42 artefak, YAML, heading wajib, kode TT.JJ.NN, tautan tema & learning path, serta bagian ## Asesmen.\n\n\nscripts/check_portal.py\nMemeriksa kelengkapan aset portal/ dan binding window.KIPP_ARTIFACTS ke output Quarto (learn/).\n\n\nscripts/build_catalog.py\nMembangkitkan ulang catalog.qmd dari ARTIFACT_REGISTER.csv.\n\n\nscripts/build_portal.py\nMerakit situs final di _public/ (portal depan + JSON/JS katalog + hasil render Quarto _site/ ke /learn/ + arsip dokumen /repository/).",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>SOP Teknis GitHub, Validasi Lokal, & Build Portal</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-sop-github-dan-build-lokal.html#menjalankan-build-pratinjau-website-secara-lokal",
+    "href": "chapters/07-sop-github-dan-build-lokal.html#menjalankan-build-pratinjau-website-secara-lokal",
+    "title": "7  SOP Teknis GitHub, Validasi Lokal, & Build Portal",
+    "section": "7.4 Menjalankan Build & Pratinjau Website Secara Lokal",
+    "text": "7.4 Menjalankan Build & Pratinjau Website Secara Lokal\n\n7.4.1 Mode Lengkap (dengan Quarto CLI)\npython scripts/check_artifacts.py\npython scripts/check_portal.py\npython scripts/build_catalog.py\nquarto render\npython scripts/build_portal.py\npython -m http.server 8000 --directory _public\nBuka http://localhost:8000/ (portal depan) dan http://localhost:8000/learn/ (materi Quarto).\n\n\n7.4.2 Mode Pratinjau Cepat (Tanpa Quarto)\npython scripts/build_portal.py --allow-missing-quarto\npython -m http.server 8000 --directory _public\n(Pada mode ini halaman /learn/ berisi placeholder sementara hingga quarto render dijalankan; jangan digunakan untuk publikasi final.)",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>SOP Teknis GitHub, Validasi Lokal, & Build Portal</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-penilaian-dan-lampiran.html",
+    "href": "chapters/08-penilaian-dan-lampiran.html",
+    "title": "8  Penilaian, Checklist Kesiapan, & Lampiran",
+    "section": "",
+    "text": "8.1 Rubrik Penilaian Proyek Pilot (Usulan)\nPenilaian tidak diukur dari sekadar jumlah commit, melainkan dari bukti Pull Request, komentar review, hasil pengujian, presentasi showcase, dan refleksi individu:",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Penilaian, Checklist Kesiapan, & Lampiran</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-penilaian-dan-lampiran.html#rubrik-penilaian-proyek-pilot-usulan",
+    "href": "chapters/08-penilaian-dan-lampiran.html#rubrik-penilaian-proyek-pilot-usulan",
+    "title": "8  Penilaian, Checklist Kesiapan, & Lampiran",
+    "section": "",
+    "text": "Kriteria\nBobot\nBukti Utama\n\n\n\n\nKontribusi individual\n25%\nIssue, PR, commit yang terverifikasi, dan peran nyata di tim.\n\n\nKomunikasi dan TAIDA\n25%\nPenerapan TAIDA pada artefak, learning path, paper promosi, dan showcase 5 menit.\n\n\nKolaborasi dan peer review\n20%\nUmpan balik substantif pada PR tim lain dan respons revisi.\n\n\nKualitas / kegunaan artefak\n20%\nLolos Quality Gate, reproduksibilitas contoh, dan hasil user test.\n\n\nRefleksi dan integritas AI\n10%\nAtribusi AI jujur, kepatuhan privasi/sitasi, dan refleksi individu.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Penilaian, Checklist Kesiapan, & Lampiran</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-penilaian-dan-lampiran.html#checklist-pra-pull-request",
+    "href": "chapters/08-penilaian-dan-lampiran.html#checklist-pra-pull-request",
+    "title": "8  Penilaian, Checklist Kesiapan, & Lampiran",
+    "section": "8.2 Checklist Pra-Pull Request",
+    "text": "8.2 Checklist Pra-Pull Request\nSebelum Ketua Kelompok menekan tombol Create pull request, pastikan seluruh butir berikut terpenuhi:\n\nID, kode TT.JJ.NN, dan pemilik sesuai ARTIFACT_REGISTER.csv.\nTidak ada placeholder [ISI ...] yang tertinggal pada bagian inti.\nSeluruh fakta dan referensi telah diverifikasi ke sumber primer nyata.\nContoh kode/prompt/langkah praktikum sudah diuji nyata dan hasilnya dicatat.\nPenggunaan AI dan keterbatasannya dijelaskan secara jujur.\nBebas data pribadi responden, API key, token, atau materi tanpa izin.\npython scripts/check_artifacts.py dan python scripts/check_portal.py lulus (PASS).\nMeminta minimal 1 reviewer dari tim berbeda.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Penilaian, Checklist Kesiapan, & Lampiran</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-penilaian-dan-lampiran.html#glosarium-singkat",
+    "href": "chapters/08-penilaian-dan-lampiran.html#glosarium-singkat",
+    "title": "8  Penilaian, Checklist Kesiapan, & Lampiran",
+    "section": "8.3 Glosarium Singkat",
+    "text": "8.3 Glosarium Singkat\n\nArtefak: Satu unit karya akademik di topics/ berupa Knowledge, Skills, AI Prompts, atau Case Study.\nBranch: Ruang kerja Git terpisah untuk mengerjakan satu artefak tanpa mengganggu branch main.\nLearning Path: Alur belajar per tema yang merangkai 7 artefak secara berurutan lengkap dengan TAIDA dan asesmen.\nPull Request (PR): Usulan penggabungan perubahan branch ke main yang wajib melewati peer review dan cek otomatis.\nQuality Gate: Daftar syarat mutu minimum sebelum artefak dapat disetujui dan dipublikasikan.\nTAIDA: Kerangka komunikasi persuasif (Target, Attention, Interest, Desire, Action).\nTriune Intelligence: Sinergi kecerdasan individu, kecerdasan kolektif, dan kecerdasan artifisial.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Penilaian, Checklist Kesiapan, & Lampiran</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-penilaian-dan-lampiran.html#indeks-berkas-pendukung-pada-buku-ini",
+    "href": "chapters/08-penilaian-dan-lampiran.html#indeks-berkas-pendukung-pada-buku-ini",
+    "title": "8  Penilaian, Checklist Kesiapan, & Lampiran",
+    "section": "8.4 Indeks Berkas Pendukung pada Buku Ini",
+    "text": "8.4 Indeks Berkas Pendukung pada Buku Ini\nUntuk memudahkan penggunaan langsung, seluruh prompt dan checklist siap salin juga disimpan di folder pendukung proyek buku ini:\n\nprompts/01-peran-chatbot.md — Prompt 3 peran chatbot (Orkestrator, Penulis, Reviewer).\nprompts/02-enam-tahap-artefak.md — Prompt 6 tahap pengerjaan (Draf Learning Path s.d. Finalisasi).\nprompts/03-paper-taida-dan-slide.md — Prompt paper promosi TAIDA dan slide-deck 5 slide + diagram Mermaid.\ntemplates/checklist-quality-gate-dan-pr.md — Checklist gabungan Quality Gate, Peer Review, User Test, dan PR.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Penilaian, Checklist Kesiapan, & Lampiran</span>"
+    ]
+  }
+]
